@@ -1,4 +1,4 @@
-# Hi, I'm Nour Chaibi aka Nira👋
+# Hi, I'm Nour Chaibi aka Nwira👋
 ### Cybersecurity Engineering Student | Offensive & Defensive Security | DevSecOps | CTF Player
 
 ## 🕹️
